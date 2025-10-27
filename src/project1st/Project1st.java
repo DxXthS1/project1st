@@ -16,6 +16,21 @@ public class Project1st {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-    }
     
+
+   int x=5;
+   int y=9; 
+   int sum = x+y;
+   int umnozhenie = x*y;
+   int delenie = y/x;
+   double stepen = Math.pow(x, y);
+   int vichitanie = y-x;
+   System.out.println("sum="+sum);
+   System.out.println("umnozhenie="+umnozhenie);
+   System.out.println("delenie="+delenie);
+   System.out.println("stepen="+stepen);
+   System.out.println("vichitanie="+vichitanie);
+    }
+
+
 }
